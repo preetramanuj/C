@@ -1,0 +1,6 @@
+# Compiled C/C++ output
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
